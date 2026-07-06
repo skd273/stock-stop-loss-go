@@ -1,0 +1,10 @@
+poll_interval_seconds: 120
+market_hours_only: true
+alert_cooldown_minutes: 20
+currency_label: "INR"
+sound_file: "/System/Library/Sounds/Glass.aiff"
+watches:
+  - symbol: "ETERNAL.NS"
+    threshold: 275
+  - symbol: "ASIANPAINT.NS"
+    threshold: 2500
